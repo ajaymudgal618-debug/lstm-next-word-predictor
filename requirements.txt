@@ -8,3 +8,6 @@ tensorflow
 scikeras
 ipykernel
 nltk
+protobuf<=3.20.3
+rich
+altair==4.2.2
